@@ -1,6 +1,6 @@
 # Kali Linux Exploration
 
-A beginner-friendly introduction to Kali Linux for CyberRangeCZ Platform.
+A beginner-friendly introduction to Kali Linux.
 
 ## Overview
 
