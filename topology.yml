@@ -3,9 +3,9 @@ name: kali-exploration
 hosts:
   - name: kali
     base_box:
-      image: kali
-      mgmt_user: debian
-    flavor: standard.small
+      image: kali-x86_64
+      mgmt_user: root
+    flavor: kali.large
 
 routers:
   - name: router
